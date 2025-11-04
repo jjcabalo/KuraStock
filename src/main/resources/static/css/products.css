@@ -1,0 +1,461 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Ultra', serif;
+}
+
+body {
+    background-color: #f7ecda;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 330px;
+    background-color: #FFFFFF;
+    border-right: 2px solid #5C5C5C;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+}
+
+.sidebar-top {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.logo img {
+    width: 260px;
+}
+
+.nav a,
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    color: #003F1F;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: 0.2s;
+    font-family: 'Ultra', serif;
+    font-size: 20px;
+}
+
+.nav a.active,
+.nav a:hover {
+    background-color: #E4F2EA;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #545454;
+}
+
+.nav a img {
+    width: 22px;
+}
+
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #003b15;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px;
+}
+
+.logout img {
+    width: 22px;
+}
+
+.main {
+    flex: 1;
+    padding: 25px 40px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+    /* allow the search area to stretch */
+}
+
+.search-bar {
+    position: relative;
+    flex: 1;
+    /* make search bar expand to fill available space */
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px 40px 10px 15px;
+    border-radius: 20px;
+    border: 2px solid #000;
+    outline: none;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 1);
+}
+
+
+.search-icon {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    width: 20px;
+}
+
+.home-icon {
+    width: 45px;
+}
+
+.welcome img {
+    width: 190px;
+}
+
+.dashboard-section {
+    margin-top: 30px;
+}
+
+.dashboard-section h1 {
+    font-family: 'Ultra', serif;
+    color: #003F1F;
+    font-size: 35px;
+}
+
+.dashboard-section p {
+    font-size: 15px;
+    color: #003b15;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+html,
+body {
+    height: 100%;
+    overflow: hidden;
+}
+
+.main {
+    flex: 1;
+    padding: 25px 40px;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+/* --- Logout Modal --- */
+.logout-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    /* gray-out background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    /* hidden by default */
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 999;
+}
+
+.logout-overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.logout-box {
+    background: #f7ecda;
+    border-radius: 18px;
+    padding: 40px 60px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border: 2px solid #000;
+    font-family: 'Ultra', serif;
+}
+
+.logout-icon {
+    width: 50px;
+    height: 50px;
+    background: #7994C4;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+}
+
+.logout-box h2 {
+    font-size: 28px;
+    color: #001b36;
+    margin-bottom: 30px;
+}
+
+.logout-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.logout-buttons button {
+    padding: 12px 40px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 2px 3px 0 #000;
+    transition: transform 0.1s;
+}
+
+.logout-buttons button:active {
+    transform: translateY(2px);
+}
+
+.cancel-btn {
+    background: #F8759A;
+    color: white;
+}
+
+.logout-btn {
+    background: #7994C4;
+    color: white;
+}
+
+.products-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.products-header h1 {
+    font-family: 'Ultra', serif;
+    color: #003F1F;
+    font-size: 35px;
+}
+
+.products-header .add-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.products-header .add-btn img {
+    width: 28px;
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 4px 4px 0 #000;
+    border: 2px solid #000;
+    padding: 30px;
+    margin-top: 15px;
+    min-height: 78vh;
+}
+
+.product-card .search-bar {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.product-card .search-bar input {
+    width: 100%;
+    padding: 10px 40px 10px 15px;
+    border-radius: 20px;
+    border: 2px solid #000;
+    outline: none;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 1);
+}
+
+.product-card .search-bar .search-icon {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    width: 20px;
+}
+
+.table-wrapper {
+    border: 2px solid #000;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 3px 3px 0 #000;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.product-table th {
+    text-align: left;
+    padding: 12px 18px;
+    background: #E4F2EA;
+    color: #003F1F;
+    font-weight: 800;
+    border-bottom: 2px solid #000;
+}
+
+.product-table td {
+    padding: 12px 18px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+    font-weight: 600;
+}
+
+.product-table tr:last-child td {
+    border-bottom: none;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.actions img {
+    width: 18px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.actions img:hover {
+    transform: scale(1.2);
+}
+
+/* --- Product Modals (same fade as logout) --- */
+.product-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 999;
+}
+
+.product-overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.product-overlay h2 {
+    font-size: 28px;
+    color: #001b36;
+    margin-bottom: 20px;
+}
+
+.product-overlay p {
+    font-size: 16px;
+    color: #001b36;
+    margin-bottom: 30px;
+}
+
+.product-box {
+    background: #f7ecda;
+    border-radius: 18px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border: 2px solid #000;
+    font-family: 'Ultra', serif;
+    width: 450px;
+    transform: scale(0.9);
+    transition: transform 0.25s ease;
+}
+
+.product-overlay.active .product-box {
+    transform: scale(1);
+}
+
+.product-box.small {
+    width: 350px;
+}
+
+/* Inputs */
+.product-box input,
+.product-box select {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid #000;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 0 #000;
+}
+
+/* Buttons */
+.product-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.product-buttons button {
+    flex: 1;
+    padding: 14px 0;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 2px 3px 0 #000;
+    transition: all 0.2s ease;
+}
+
+/* Button press animation */
+.product-buttons button:active {
+    transform: scale(0.96);
+    box-shadow: 1px 1px 0 #000;
+    filter: brightness(0.9);
+}
+
+/* Colors */
+.product-buttons .cancel-btn {
+    background: #F8759A;
+    color: white;
+}
+
+.product-buttons .confirm-btn,
+.product-buttons .delete-btn {
+    background: #7994C4;
+    color: white;
+}

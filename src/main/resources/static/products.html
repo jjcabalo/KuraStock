@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KuraStock | Products</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/products.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Ultra&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/logo_h_i.svg">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <div class="logo">
+                    <img src="images/logo_short.svg" alt="KuroStock Logo">
+                </div>
+                <nav class="nav">
+                    <a href="dashboard.html"><img src="images/dashboard_i.svg" alt="">Dashboard</a>
+                    <a href="products.html" class="active"><img src="images/products_i.svg" alt="">Products</a>
+                    <a href="stocks.html"><img src="images/stocks_i.svg" alt="">Stocks</a>
+                    <a href="suppliers.html"><img src="images/suppliers_i.svg" alt="">Suppliers</a>
+                    <a href="categories.html"><img src="images/categories_i.svg" alt="">Categories</a>
+                    <a href="sales.html"><img src="images/sales_i.svg" alt="">Sales</a>
+                    <a href="purchase.html"><img src="images/purchase_i.svg" alt="">Purchase</a>
+                    <a href="reports.html"><img src="images/reports_i.svg" alt="">Reports</a>
+                    <a href="settings.html"><img src="images/settings_i.svg" alt="">Settings</a>
+                </nav>
+            </div>
+            <a href="#" class="logout"><img src="images/logout_i.svg" alt="">Log Out</a>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="main">
+            <header class="header">
+                <div class="search-area">
+                    <img src="images/products_i_circle.svg" class="home-icon" alt="">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search anything">
+                        <img src="images/search_i.svg" class="search-icon" alt="">
+                    </div>
+                </div>
+                <div class="welcome">
+                    <img src="images/welcome_admin.svg" alt="Welcome Admin">
+                </div>
+            </header>
+
+            <section class="dashboard-section">
+                <div class="products-header">
+                    <h1>Products</h1>
+                    <button class="add-btn">
+                        <img src="images/add_i.svg" alt="Add Product">
+                    </button>
+                </div>
+                <p>Manage your product inventory.</p>
+
+                <div class="product-card">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search products...">
+                        <img src="images/search_i.svg" class="search-icon" alt="Search">
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="product-table">
+                            <thead>
+                                <tr>
+                                    <th>SKU NUMBER</th>
+                                    <th>PRODUCT NAME</th>
+                                    <th>CATEGORY</th>
+                                    <th>IN-STOCK</th>
+                                    <th>MINIMUM</th>
+                                    <th>REORDER QUANTITY</th>
+                                    <th>UNIT PRICE</th>
+                                    <th>ACTIONS</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>SKU-1001</td>
+                                    <td>SINIGANG MIX</td>
+                                    <td>FOOD</td>
+                                    <td>12 items</td>
+                                    <td>40 items</td>
+                                    <td>128 items</td>
+                                    <td>₱827.23</td>
+                                    <td class="actions">
+                                        <img src="images/edit_i.svg" alt="Edit">
+                                        <img src="images/delete_i.svg" alt="Delete">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>SKU-1002</td>
+                                    <td>COFFEE POWDER</td>
+                                    <td>BEVERAGE</td>
+                                    <td>35 items</td>
+                                    <td>20 items</td>
+                                    <td>60 items</td>
+                                    <td>₱450.00</td>
+                                    <td class="actions">
+                                        <img src="images/edit_i.svg" alt="Edit">
+                                        <img src="images/delete_i.svg" alt="Delete">
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+<!-- Logout Modal (hidden by default) -->
+<div class="logout-overlay" id="logoutModal">
+    <div class="logout-box">
+        <div class="logout-icon">!</div>
+        <h2>Logout account?</h2>
+        <div class="logout-buttons">
+            <button class="cancel-btn">Cancel</button>
+            <button class="logout-btn">Logout</button>
+        </div>
+    </div>
+</div>
+
+<!-- Add Product Modal -->
+<div class="product-overlay" id="addProductModal">
+    <div class="product-box">
+        <div class="logout-icon">!</div>
+        <h2>Add Product</h2>
+        <p>Fill in the details below to add a new product to your inventory.</p>
+        <input type="text" placeholder="Enter product name here">
+        <input type="text" placeholder="Enter SKU number here">
+        <input type="text" placeholder="Select category here">
+        <input type="text" placeholder="Enter stock here">
+        <input type="text" placeholder="Enter minimum stock required here">
+        <input type="text" placeholder="Enter reorder quantity here">
+        <input type="text" placeholder="Enter unit price here">
+        <div class="product-buttons">
+            <button class="cancel-btn">Cancel</button>
+            <button class="confirm-btn">Confirm</button>
+        </div>
+    </div>
+</div>
+
+<!-- Edit Product Modal -->
+<div class="product-overlay" id="editProductModal">
+    <div class="product-box">
+        <div class="logout-icon">!</div>
+        <h2>Edit Product</h2>
+        <p>Update the product information to keep your inventory accurate.</p>
+        <input type="text" placeholder="Enter product name here">
+        <input type="text" placeholder="Enter SKU number here">
+        <input type="text" placeholder="Select category here">
+        <input type="text" placeholder="Enter stock here">
+        <input type="text" placeholder="Enter minimum stock required here">
+        <input type="text" placeholder="Enter reorder quantity here">
+        <input type="text" placeholder="Enter unit price here">
+        <div class="product-buttons">
+            <button class="cancel-btn">Cancel</button>
+            <button class="confirm-btn">Confirm</button>
+        </div>
+    </div>
+</div>
+
+<!-- Delete Product Modal -->
+<div class="product-overlay" id="deleteProductModal">
+    <div class="product-box small">
+        <div class="logout-icon">!</div>
+        <h2>Delete Product</h2>
+        <div class="product-buttons">
+            <button class="cancel-btn">Cancel</button>
+            <button class="delete-btn">Delete</button>
+        </div>
+    </div>
+</div>
+
+</html>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // --- Helper Functions ---
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) modal.classList.add('active');
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) modal.classList.remove('active');
+        }
+
+        // --- Logout Modal ---
+        const logoutBtn = document.querySelector('.logout');
+        const logoutModal = document.getElementById('logoutModal');
+        const logoutCancelBtn = logoutModal?.querySelector('.cancel-btn');
+
+        if (logoutBtn && logoutModal && logoutCancelBtn) {
+            logoutBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                logoutModal.classList.add('active');
+            });
+
+            logoutCancelBtn.addEventListener('click', () => {
+                logoutModal.classList.remove('active');
+            });
+        }
+
+        // --- Product Modals ---
+        // Add Product
+        document.querySelector('.add-btn')?.addEventListener('click', () => openModal('addProductModal'));
+
+        // Edit Product
+        document.querySelectorAll('.actions img[alt="Edit"]').forEach(btn =>
+            btn.addEventListener('click', () => openModal('editProductModal'))
+        );
+
+        // Delete Product
+        document.querySelectorAll('.actions img[alt="Delete"]').forEach(btn =>
+            btn.addEventListener('click', () => openModal('deleteProductModal'))
+        );
+
+        // Close any modal on Cancel
+        document.querySelectorAll('.cancel-btn').forEach(btn =>
+            btn.addEventListener('click', () => {
+                const modal = btn.closest('.product-overlay, .logout-modal');
+                if (modal) modal.classList.remove('active');
+            })
+        );
+    });
+</script>

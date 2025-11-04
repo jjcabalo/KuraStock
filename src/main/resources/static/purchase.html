@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KuraStock | Purchase</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/purchase.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Ultra&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/logo_h_i.svg">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <div class="logo">
+                    <img src="images/logo_short.svg" alt="KuroStock Logo">
+                </div>
+                <nav class="nav">
+                    <a href="dashboard.html"><img src="images/dashboard_i.svg" alt="">Dashboard</a>
+                    <a href="products.html"><img src="images/products_i.svg" alt="">Products</a>
+                    <a href="stocks.html"><img src="images/stocks_i.svg" alt="">Stocks</a>
+                    <a href="suppliers.html"><img src="images/suppliers_i.svg" alt="">Suppliers</a>
+                    <a href="categories.html"><img src="images/categories_i.svg" alt="">Categories</a>
+                    <a href="sales.html"><img src="images/sales_i.svg" alt="">Sales</a>
+                    <a href="purchase.html" class="active"><img src="images/purchase_i.svg" alt="">Purchase</a>
+                    <a href="reports.html"><img src="images/reports_i.svg" alt="">Reports</a>
+                    <a href="settings.html"><img src="images/settings_i.svg" alt="">Settings</a>
+                </nav>
+            </div>
+            <a href="#" class="logout"><img src="images/logout_i.svg" alt="">Log Out</a>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="main">
+            <header class="header">
+                <div class="search-area">
+                    <img src="images/purchase_i_circle.svg" class="home-icon" alt="">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search anything">
+                        <img src="images/search_i.svg" class="search-icon" alt="">
+                    </div>
+                </div>
+                <div class="welcome">
+                    <img src="images/welcome_admin.svg" alt="Welcome Admin">
+                </div>
+            </header>
+
+            <section class="dashboard-section">
+                <div class="purchase-header">
+                    <h1>Purchase Order</h1>
+                    <button class="open-lowstock-btn">
+                        <img src="images/add_i.svg" alt="Add Sale">
+                    </button>
+                </div>
+                <p>Add to view low stock and create purchase order.</p>
+                <div class="cards">
+                    <div class="card peach">
+                        <img src="images/total_products_i.svg" alt="">
+                        <h2>1234</h2>
+                        <h3>Below Minimum</h3>
+                        <p>Total count of products</p>
+                    </div>
+                    <div class="card pink">
+                        <img src="images/low_stock_items_i.svg" alt="">
+                        <h2>300</h2>
+                        <h3>No Stock Items</h3>
+                        <p>Needs Attention</p>
+                    </div>
+                    <div class="card green">
+                        <img src="images/total_inventory_value_i.svg" alt="">
+                        <h2>300</h2>
+                        <h3>Above Minimum</h3>
+                        <p>Above minimum product summation</p>
+                    </div>
+                    <div class="card purple">
+                        <img src="images/number_of_orders_today_i.svg" alt="">
+                        <h2>8</h2>
+                        <h3>Number of Orders Made</h3>
+                        <p>Displaying total number of orders made...</p>
+                    </div>
+                </div>
+
+                <div class="purchase-card">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search purchase orders...">
+                        <img src="images/search_i.svg" class="search-icon" alt="Search">
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="purchase-table">
+                            <thead>
+                                <tr>
+                                    <th>PO NUMBER</th>
+                                    <th>SUPPLIER</th>
+                                    <th>ORDER DATE</th>
+                                    <th>ITEM LIST</th>
+                                    <th>UNIT PRICE</th>
+                                    <th>TOTAL AMOUNT</th>
+                                    <th>ACTIONS</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>PO-1001</td>
+                                    <td>Selene G. Aguilar</td>
+                                    <td>00/00/0000</td>
+                                    <td>Sinigang Mix, Kiwi, Milo</td>
+                                    <td>₱982.01, ₱456,827.23, ₱23.3</td>
+                                    <td>₱982,456,827.23</td>
+                                    <td class="actions">
+                                        <img src="images/view_i.svg" alt="View">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>PO-1001</td>
+                                    <td>Selene G. Aguilar</td>
+                                    <td>00/00/0000</td>
+                                    <td>Sinigang Mix, Kiwi, Milo</td>
+                                    <td>₱982.01, ₱456,827.23, ₱23.3</td>
+                                    <td>₱982,456,827.23</td>
+                                    <td class="actions">
+                                        <img src="images/view_i.svg" alt="View">
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+</body>
+
+<!-- Logout Modal (hidden by default) -->
+<div class="logout-overlay" id="logoutModal">
+    <div class="logout-box">
+        <div class="logout-icon">!</div>
+        <h2>Logout account?</h2>
+        <div class="logout-buttons">
+            <button class="cancel-btn">Cancel</button>
+            <button class="logout-btn">Logout</button>
+        </div>
+    </div>
+</div>
+
+<!-- LOW STOCK PRODUCTS MODAL -->
+<div class="purchase-overlay" id="lowStockModal">
+    <div class="purchase-box">
+        <div class="logout-icon">!</div>
+        <h2>Low Stock Products</h2>
+        <p>These products are running low — consider restocking soon.</p>
+
+        <div class="lowstock-list">
+
+            <div class="lowstock-item">
+                <div class="item-info">
+                    <img src="images/alert_i.svg" alt="">
+                    <div>
+                        <strong>Product Name (SKU-1000)</strong>
+                        <span>Current Stock: 8 | Minimum Stock: 21 | Reorder Quantity: 145</span>
+                    </div>
+                </div>
+                <button class="cart-btn">
+                    <img src="images/purchase_i_circle.svg" alt="Add to Purchase Order">
+                </button>
+            </div>
+
+            <div class="lowstock-item">
+                <div class="item-info">
+                    <img src="images/alert_i.svg" alt="">
+                    <div>
+                        <strong>Product Name (SKU-1001)</strong>
+                        <span>Current Stock: 8 | Minimum Stock: 21 | Reorder Quantity: 145</span>
+                    </div>
+                </div>
+                <button class="cart-btn">
+                    <img src="images/purchase_i_circle.svg" alt="Add to Purchase Order">
+                </button>
+            </div>
+
+        </div>
+
+        <div class="purchase-buttons single">
+            <button type="button" class="cancel-btn">Back</button>
+        </div>
+    </div>
+</div>
+
+
+<!-- ADD PURCHASE ORDER MODAL -->
+<div class="purchase-overlay" id="addPurchaseModal">
+    <div class="purchase-box">
+        <div class="purchase-icon">!</div>
+        <h2>Add Purchase Order</h2>
+        <p>Generate a purchase order to restock items from suppliers.</p>
+
+        <form class="purchase-form">
+            <input type="text" placeholder="Select supplier here">
+            <input type="date" placeholder="Select order date here">
+            <div class="item-input">
+                <input type="text" placeholder="Select items here">
+                <input type="text" placeholder="Quantity">
+                <button type="button" class="add-item-btn">+</button>
+            </div>
+            <div class="item-list">Sinigang Mix [5] - ₱ 2234.31</div>
+            <div class="amount-field">
+                <input type="text" placeholder="Total Amount" readonly>
+            </div>
+            <div class="purchase-buttons">
+                <button type="button" class="cancel-btn">Cancel</button>
+                <button type="submit" class="add-btn">Add</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+<!-- VIEW PURCHASE ORDER MODAL -->
+<div class="purchase-overlay" id="viewPurchaseModal">
+    <div class="purchase-box">
+        <div class="logout-icon">!</div>
+        <h2>View Purchase Order</h2>
+        <p>Browse and track your submitted purchase orders here.</p>
+
+        <form class="purchase-form">
+            <input type="text" placeholder="Supplier Name" readonly>
+            <input type="date" readonly>
+
+            <div class="item-list">
+                Sinigang Mix [5] - ₱ 2234.31<br>
+                Milo [3] - ₱ 1234.12<br>
+                Kiwi [1] - ₱ 456.00
+            </div>
+
+            <input type="text" class="amount-field" placeholder="Total Amount" value="₱ 3,924.43" readonly>
+
+            <div class="purchase-buttons single">
+                <button type="button" class="cancel-btn">Go Back</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+</html>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // ======== LOGOUT MODAL ========
+        const logoutBtn = document.querySelector(".logout");
+        const logoutModal = document.getElementById("logoutModal");
+        const logoutCancelBtn = logoutModal?.querySelector(".cancel-btn");
+
+        if (logoutBtn && logoutModal && logoutCancelBtn) {
+            logoutBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+                logoutModal.classList.add("active");
+            });
+
+            logoutCancelBtn.addEventListener("click", () => {
+                logoutModal.classList.remove("active");
+            });
+        }
+
+        // ======== PURCHASE MODALS ========
+        const lowStockModal = document.getElementById("lowStockModal");
+        const addPurchaseModal = document.getElementById("addPurchaseModal");
+        const viewPurchaseModal = document.getElementById("viewPurchaseModal");
+
+        const addBtn = document.querySelector(".open-lowstock-btn"); // "+" button
+        const cartBtns = document.querySelectorAll(".cart-btn"); // 🛒 buttons
+        const viewIcons = document.querySelectorAll(".actions img"); // 👁️ icons
+        const cancelBtns = document.querySelectorAll(".cancel-btn"); // all cancel buttons
+
+        // "+" button → show LOW STOCK modal
+        if (addBtn && lowStockModal) {
+            addBtn.addEventListener("click", () => {
+                lowStockModal.classList.add("active");
+            });
+        }
+
+        // 🛒 cart button → open ADD PURCHASE modal
+        cartBtns.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                if (lowStockModal) lowStockModal.classList.remove("active");
+                if (addPurchaseModal) addPurchaseModal.classList.add("active");
+            });
+        });
+
+        // 👁️ view icon → open VIEW PURCHASE modal
+        viewIcons.forEach((icon) => {
+            icon.addEventListener("click", () => {
+                if (viewPurchaseModal) viewPurchaseModal.classList.add("active");
+            });
+        });
+
+        // ======== CLOSE MODALS ========
+        cancelBtns.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                [lowStockModal, addPurchaseModal, viewPurchaseModal, logoutModal].forEach((modal) => {
+                    if (modal) modal.classList.remove("active");
+                });
+            });
+        });
+
+        // ======== CLICK OUTSIDE TO CLOSE (PURCHASE MODALS ONLY) ========
+        document.querySelectorAll(".purchase-overlay").forEach((overlay) => {
+            overlay.addEventListener("click", (e) => {
+                if (e.target === overlay) {
+                    overlay.classList.remove("active");
+                }
+            });
+        });
+    });
+</script>

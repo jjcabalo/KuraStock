@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KuraStock | Sales</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/sales.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Ultra&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/logo_h_i.svg">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <div class="logo">
+                    <img src="images/logo_short.svg" alt="KuroStock Logo">
+                </div>
+                <nav class="nav">
+                    <a href="dashboard.html"><img src="images/dashboard_i.svg" alt="">Dashboard</a>
+                    <a href="products.html"><img src="images/products_i.svg" alt="">Products</a>
+                    <a href="stocks.html"><img src="images/stocks_i.svg" alt="">Stocks</a>
+                    <a href="suppliers.html"><img src="images/suppliers_i.svg" alt="">Suppliers</a>
+                    <a href="categories.html"><img src="images/categories_i.svg" alt="">Categories</a>
+                    <a href="sales.html" class="active"><img src="images/sales_i.svg" alt="">Sales</a>
+                    <a href="purchase.html"><img src="images/purchase_i.svg" alt="">Purchase</a>
+                    <a href="reports.html"><img src="images/reports_i.svg" alt="">Reports</a>
+                    <a href="settings.html"><img src="images/settings_i.svg" alt="">Settings</a>
+                </nav>
+            </div>
+            <a href="#" class="logout"><img src="images/logout_i.svg" alt="">Log Out</a>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="main">
+            <header class="header">
+                <div class="search-area">
+                    <img src="images/sales_i_circle.svg" class="home-icon" alt="">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search anything">
+                        <img src="images/search_i.svg" class="search-icon" alt="">
+                    </div>
+                </div>
+                <div class="welcome">
+                    <img src="images/welcome_admin.svg" alt="Welcome Admin">
+                </div>
+            </header>
+
+            <section class="dashboard-section">
+                <div class="sales-header">
+                    <h1>Sales Order</h1>
+                    <button class="add-btn">
+                        <img src="images/add_i.svg" alt="Add Sale">
+                    </button>
+                </div>
+                <p>Manage customer orders.</p>
+
+                <div class="sales-card">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search customer orders...">
+                        <img src="images/search_i.svg" class="search-icon" alt="Search">
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="sales-table">
+                            <thead>
+                                <tr>
+                                    <th>SO NUMBER</th>
+                                    <th>CUSTOMER NAME</th>
+                                    <th>CONTACT NO.</th>
+                                    <th>SALES DATE</th>
+                                    <th>ITEM LIST</th>
+                                    <th>TOTAL PRICE</th>
+                                    <th>ACTIONS</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>SO-1001</td>
+                                    <td>Selene G. Aguilar</td>
+                                    <td>09000000000</td>
+                                    <td>00/00/0000</td>
+                                    <td>Sinigang Mix, Kiwi Shoe Shine</td>
+                                    <td>₱982,456,827.23</td>
+                                    <td class="actions">
+                                        <img src="images/view_i.svg" alt="View">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>SO-1001</td>
+                                    <td>Selene G. Aguilar</td>
+                                    <td>09000000000</td>
+                                    <td>00/00/0000</td>
+                                    <td>Sinigang Mix, Kiwi Shoe Shine</td>
+                                    <td>₱982,456,827.23</td>
+                                    <td class="actions">
+                                        <img src="images/view_i.svg" alt="View">
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+<!-- Logout Modal -->
+<div class="logout-overlay" id="logoutModal">
+    <div class="logout-box">
+        <div class="logout-icon">!</div>
+        <h2>Logout account?</h2>
+        <div class="logout-buttons">
+            <button class="cancel-btn">Cancel</button>
+            <button class="logout-btn">Logout</button>
+        </div>
+    </div>
+</div>
+
+<!-- ADD SALES ORDER MODAL -->
+<div class="logout-overlay" id="addSalesModal">
+    <div class="logout-box sales-box">
+        <div class="logout-icon">!</div>
+        <h2>Add Sales Order</h2>
+        <p>Create a new sales order to record customer purchases.</p>
+
+        <form>
+            <input type="text" placeholder="Enter customer name here">
+            <input type="text" placeholder="Enter customer contact number here">
+            <input type="date" placeholder="Select sales date here">
+
+            <div class="item-select">
+                <input type="text" placeholder="Select items here">
+                <input type="text" placeholder="Quantity">
+                <button type="button" class="add-item-btn">+</button>
+            </div>
+            <div class="item-list">Sinigang Mix [5] - ₱ 2234.31</div>
+            <input type="text" class="amount-field" placeholder="Total Price" readonly>
+        </form>
+
+        <div class="sales-buttons">
+            <button class="cancel-btn">Cancel</button>
+            <button class="confirm-btn">Confirm</button>
+        </div>
+    </div>
+</div>
+
+<!-- VIEW SALES ORDER MODAL -->
+<div class="logout-overlay" id="viewSalesModal">
+    <div class="logout-box sales-box">
+        <div class="logout-icon">!</div>
+        <h2>View Sales Order</h2>
+        <p>Review and manage your existing sales orders here.</p>
+
+        <form>
+            <input type="text" placeholder="Enter customer name here" readonly>
+            <input type="text" placeholder="Enter customer contact number here" readonly>
+            <input type="date" readonly>
+
+            <div class="item-list">Sinigang Mix [5] - ₱ 2234.31</div>
+            <input type="text" placeholder="Total Price" readonly>
+        </form>
+
+        <div class="sales-buttons single">
+            <button class="cancel-btn">Go Back</button>
+        </div>
+    </div>
+</div>
+
+</html>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // ===== Helper Functions =====
+        const openModal = (modal) => modal?.classList.add("active");
+        const closeModal = (modal) => modal?.classList.remove("active");
+
+        // ===== Logout Modal =====
+        const logoutBtn = document.querySelector(".logout");
+        const logoutModal = document.getElementById("logoutModal");
+        const logoutCancelBtn = logoutModal?.querySelector(".cancel-btn");
+
+        if (logoutBtn && logoutModal && logoutCancelBtn) {
+            logoutBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+                openModal(logoutModal);
+            });
+
+            logoutCancelBtn.addEventListener("click", () => closeModal(logoutModal));
+
+            // Close when clicking outside
+            logoutModal.addEventListener("click", (e) => {
+                if (e.target === logoutModal) closeModal(logoutModal);
+            });
+        }
+
+        // ===== Sales Modals =====
+        const addModal = document.getElementById("addSalesModal");
+        const viewModal = document.getElementById("viewSalesModal");
+        const addBtn = document.querySelector(".add-btn");
+        const viewIcons = document.querySelectorAll(".actions img");
+        const cancelBtns = document.querySelectorAll(".cancel-btn");
+
+        // Open Add Sales Modal
+        if (addBtn && addModal) {
+            addBtn.addEventListener("click", () => openModal(addModal));
+        }
+
+        // Open View Sales Modal
+        if (viewIcons.length && viewModal) {
+            viewIcons.forEach(icon =>
+                icon.addEventListener("click", () => openModal(viewModal))
+            );
+        }
+
+        // Close all modals on Cancel
+        cancelBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".logout-overlay, .sales-overlay")
+                    .forEach(overlay => closeModal(overlay));
+            });
+        });
+
+        // Click outside to close (for all overlays)
+        document.querySelectorAll(".logout-overlay, .sales-overlay").forEach(overlay => {
+            overlay.addEventListener("click", (e) => {
+                if (e.target === overlay) closeModal(overlay);
+            });
+        });
+    });
+</script>

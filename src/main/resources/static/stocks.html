@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KuraStock | Stocks</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/stocks.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Ultra&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/logo_h_i.svg">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <div class="logo">
+                    <img src="images/logo_short.svg" alt="KuroStock Logo">
+                </div>
+                <nav class="nav">
+                    <a href="dashboard.html"><img src="images/dashboard_i.svg" alt="">Dashboard</a>
+                    <a href="products.html"><img src="images/products_i.svg" alt="">Products</a>
+                    <a href="stocks.html" class="active"><img src="images/stocks_i.svg" alt="">Stocks</a>
+                    <a href="suppliers.html"><img src="images/suppliers_i.svg" alt="">Suppliers</a>
+                    <a href="categories.html"><img src="images/categories_i.svg" alt="">Categories</a>
+                    <a href="sales.html"><img src="images/sales_i.svg" alt="">Sales</a>
+                    <a href="purchase.html"><img src="images/purchase_i.svg" alt="">Purchase</a>
+                    <a href="reports.html"><img src="images/reports_i.svg" alt="">Reports</a>
+                    <a href="settings.html"><img src="images/settings_i.svg" alt="">Settings</a>
+                </nav>
+            </div>
+            <a href="#" class="logout"><img src="images/logout_i.svg" alt="">Log Out</a>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="main">
+            <header class="header">
+                <div class="search-area">
+                    <img src="images/stocks_i_circle.svg" class="home-icon" alt="">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search anything">
+                        <img src="images/search_i.svg" class="search-icon" alt="">
+                    </div>
+                </div>
+                <div class="welcome">
+                    <img src="images/welcome_admin.svg" alt="Welcome Admin">
+                </div>
+            </header>
+
+            <section class="dashboard-section">
+                <div class="stocks-header">
+                    <h1>Stock Management</h1>
+                    <button class="add-btn stock-in-btn"><img src="images/stock_in_i.svg"></button>
+                    <button class="add-btn stock-out-btn"><img src="images/stock_out_i.svg"></button>
+                </div>
+                <p>Manage stock in and stock out.</p>
+
+                <!-- Stock Management Tabs -->
+                <div class="stock-tabs">
+                    <button class="tab-btn active" id="stockInBtn">
+                        <img src="images/stock_in_i_y.svg" alt=""> Stock In
+                    </button>
+                    <button class="tab-btn" id="stockOutBtn">
+                        <img src="images/stock_out_i_y.svg" alt=""> Stock Out
+                    </button>
+                </div>
+
+                <!-- Stock In Table -->
+                <div class="stock-table" id="stockInTable">
+                    <div class="table-search">
+                        <input type="text" placeholder="Search stock movements...">
+                        <img src="images/search_i.svg" alt="">
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="product-table">
+                            <thead>
+                                <tr>
+                                    <th>PO NUMBER</th>
+                                    <th>SUPPLIER</th>
+                                    <th>TRANSACTION DATE</th>
+                                    <th>ITEM LIST</th>
+                                    <th>TOTAL PRICE</th>
+                                    <th>ADDITIONAL NOTES</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>PO-0000</td>
+                                    <td>COMPANY NAME</td>
+                                    <td>00/00/0000</td>
+                                    <td>Sinigang Mix</td>
+                                    <td>₱627.23</td>
+                                    <td>No additional notes needed.</td>
+                                </tr>
+                                <tr>
+                                    <td>PO-0001</td>
+                                    <td>HANABISHI</td>
+                                    <td>10/10/2025</td>
+                                    <td>Air Fryer</td>
+                                    <td>₱1,200.00</td>
+                                    <td>Delivered and verified.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Stock Out Table -->
+                <div class="stock-table hidden" id="stockOutTable">
+                    <div class="table-search">
+                        <input type="text" placeholder="Search stock movements...">
+                        <img src="images/search_i.svg" alt="">
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="product-table">
+                            <thead>
+                                <tr>
+                                    <th>SO NUMBER</th>
+                                    <th>CUSTOMER NAME</th>
+                                    <th>CONTACT NO.</th>
+                                    <th>TRANSACTION DATE</th>
+                                    <th>ITEM LIST</th>
+                                    <th>TOTAL PRICE</th>
+                                    <th>ADDITIONAL NOTES</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>SO-0000</td>
+                                    <td>JUAN DE LA CRUZ</td>
+                                    <td>09XX-XXX-XXXX</td>
+                                    <td>00/00/0000</td>
+                                    <td>Sinigang Mix</td>
+                                    <td>₱500.00</td>
+                                    <td>No additional notes.</td>
+                                </tr>
+                                <tr>
+                                    <td>SO-0001</td>
+                                    <td>MARIA CLARA</td>
+                                    <td>09XX-XXX-XXXX</td>
+                                    <td>10/20/2025</td>
+                                    <td>Air Fryer</td>
+                                    <td>₱2,500.00</td>
+                                    <td>Pickup confirmed.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+<!-- Logout Modal (hidden by default) -->
+<div class="logout-overlay" id="logoutModal">
+    <div class="logout-box">
+        <div class="logout-icon">!</div>
+        <h2>Logout account?</h2>
+        <div class="logout-buttons">
+            <button class="cancel-btn">Cancel</button>
+            <button class="logout-btn">Logout</button>
+        </div>
+    </div>
+</div>
+
+<!-- STOCK IN MODAL -->
+<div class="purchase-overlay" id="stockInModal">
+    <div class="purchase-box">
+        <div class="purchase-icon">!</div>
+        <h2>Record Stock In</h2>
+        <p>Record newly received items to increase your current stock levels.</p>
+
+        <form class="purchase-form">
+            <input type="text" placeholder="Select purchase order">
+            <input type="text" placeholder="Automatic Reflect Supplier here">
+            <input type="date" placeholder="Transaction Date">
+            <div class="item-list">Sample Item [2] - ₱ 627.23</div>
+            <div class="amount-field">
+                <input type="text" placeholder="Total Price" readonly>
+            </div>
+            <input type="text" placeholder="Enter additional notes">
+            <div class="purchase-buttons">
+                <button type="button" class="cancel-btn">Cancel</button>
+                <button type="submit" class="add-btn">Stock In</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- STOCK OUT MODAL -->
+<div class="purchase-overlay" id="stockOutModal">
+    <div class="purchase-box">
+        <div class="purchase-icon">!</div>
+        <h2>Record Stock Out</h2>
+        <p>Log outgoing items to track products leaving your inventory.</p>
+
+        <form class="purchase-form">
+            <input type="text" placeholder="Select sales order">
+            <input type="text" placeholder="Enter customer name">
+            <input type="text" placeholder="Enter customer contact number">
+            <input type="date" placeholder="Transaction Date">
+            <div class="item-list">Sample Item [1] - ₱ 500.00</div>
+            <div class="amount-field">
+                <input type="text" placeholder="Total Price" readonly>
+            </div>
+            <input type="text" placeholder="Enter additional notes">
+            <div class="purchase-buttons">
+                <button type="button" class="cancel-btn">Cancel</button>
+                <button type="submit" class="add-btn">Stock Out</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+</html>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // ===== Helper Functions =====
+        const openModal = (id) => {
+            const modal = document.getElementById(id);
+            if (modal) modal.classList.add('active');
+        };
+
+        const closeModal = (id) => {
+            const modal = document.getElementById(id);
+            if (modal) modal.classList.remove('active');
+        };
+
+        // ===== Logout Modal =====
+        const logoutBtn = document.querySelector('.logout');
+        const logoutModal = document.getElementById('logoutModal');
+        const logoutCancelBtn = logoutModal?.querySelector('.cancel-btn');
+
+        if (logoutBtn && logoutModal && logoutCancelBtn) {
+            logoutBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                logoutModal.classList.add('active');
+            });
+
+            logoutCancelBtn.addEventListener('click', () => {
+                logoutModal.classList.remove('active');
+            });
+        }
+
+        // ===== Stock In / Stock Out Tabs =====
+        const stockInBtn = document.getElementById("stockInBtn");
+        const stockOutBtn = document.getElementById("stockOutBtn");
+        const stockInTable = document.getElementById("stockInTable");
+        const stockOutTable = document.getElementById("stockOutTable");
+
+        if (stockInBtn && stockOutBtn && stockInTable && stockOutTable) {
+            stockInBtn.addEventListener("click", () => {
+                stockInBtn.classList.add("active");
+                stockOutBtn.classList.remove("active");
+                stockInTable.classList.remove("hidden");
+                stockOutTable.classList.add("hidden");
+            });
+
+            stockOutBtn.addEventListener("click", () => {
+                stockOutBtn.classList.add("active");
+                stockInBtn.classList.remove("active");
+                stockOutTable.classList.remove("hidden");
+                stockInTable.classList.add("hidden");
+            });
+        }
+
+        // ===== Stock In / Out Modals =====
+        const stockInModal = document.getElementById('stockInModal');
+        const stockOutModal = document.getElementById('stockOutModal');
+        const stockInBtnIcon = document.querySelector('.stock-in-btn');
+        const stockOutBtnIcon = document.querySelector('.stock-out-btn');
+        const cancelButtons = document.querySelectorAll('.cancel-btn');
+
+        // Open Stock In Modal
+        if (stockInBtnIcon && stockInModal) {
+            stockInBtnIcon.addEventListener('click', (e) => {
+                e.preventDefault();
+                stockInModal.classList.add('active');
+            });
+        }
+
+        // Open Stock Out Modal
+        if (stockOutBtnIcon && stockOutModal) {
+            stockOutBtnIcon.addEventListener('click', (e) => {
+                e.preventDefault();
+                stockOutModal.classList.add('active');
+            });
+        }
+
+        // Close Modals on Cancel
+        cancelButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.modal, .product-overlay, .logout-modal')
+                    .forEach(modal => modal.classList.remove('active'));
+
+                if (stockInModal) stockInModal.classList.remove('active');
+                if (stockOutModal) stockOutModal.classList.remove('active');
+                if (logoutModal) logoutModal.classList.remove('active');
+            });
+        });
+    });
+</script>
